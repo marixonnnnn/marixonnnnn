@@ -23,6 +23,9 @@ I build the systems that keep small businesses running: API automations, payroll
 | [xero-payrun-builder](https://github.com/marixonnnnn/xero-payrun-builder) | Timesheets to award rules to Xero draft timesheets and invoices |
 | [ghl-contact-tools](https://github.com/marixonnnnn/ghl-contact-tools) | GoHighLevel duplicate, DNC and state scans with dry run, retries and undo |
 | [wc-account-merge](https://github.com/marixonnnnn/wc-account-merge) | WooCommerce plugin to merge duplicate customer accounts, with undo |
+| [gps-clock-in-demo](https://github.com/marixonnnnn/gps-clock-in-demo) | Demo app: clock on and off by location, offline queue, server side checks in Postgres |
+| [html-email-templates](https://github.com/marixonnnnn/html-email-templates) | Four responsive HTML emails with a build script and an automated checker |
+| [wp-pagespeed-monitor](https://github.com/marixonnnnn/wp-pagespeed-monitor) | WordPress plugin for daily PageSpeed tests, history and drop alerts |
 | [time-adjustment-automation](https://github.com/marixonnnnn/time-adjustment-automation) | GoHighLevel form submissions to Clockify time adjustments |
 
 ### Tools
